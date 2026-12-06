@@ -17,7 +17,7 @@ The raw file is about 400 MB, so it isn't stored in this repo. `scripts/download
 
 ## Approach
 - **Success measure:** total reviews (positive + negative). Owner counts come in very wide ranges, so they can't separate most games.
-- **Hit:** 1,000+ reviews and 80%+ positive. 4,972 games (4% of all games) meet this.
+- **Hit:** 1,000+ reviews and 80%+ positive. 4,972 games (4% of all games) meet this. Note: Thresholds aligned with Steams review score thresholds (source: https://www.steampageanalyzer.com/blog/steam-review-score-thresholds)
 - **Cleaning notes:** fixed a broken header in the raw file, rebuilt original prices from sale prices, and found columns where 0 means "no data". Details are in notebook 01.
 
 ## Repo structure
